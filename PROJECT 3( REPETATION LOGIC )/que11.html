@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUestion 11</title>
+</head>
+<body>
+    <h1>Question 11</h1>
+    <p>.Write javascript program Check weather num is prime or not using for loop </p>
+    
+
+    <p>open terminal to see results</p>
+    <script>
+
+
+let num = 17;
+let isPrime = true;
+if (num <= 1) {
+    isPrime = false;
+} else {
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) {
+            isPrime = false;
+            break;
+        }
+    }
+}
+if (isPrime) {
+    console.log(num + " is prime");
+} else {
+    console.log(num + " is not prime");
+}
+
+
+
+    </script>
+</body>
+</html>
